@@ -58,8 +58,7 @@ Maps over the list of expenses and renders ExpenseItem.
 ### ExpenseItem
 
 Displays individual expense details, including a category-specific icon.
-### Backend
-Routes:
+### Backend Routes:
 
 /api/users (POST, GET, PUT, DELETE)
 Handles user creation, retrieval, updates, and deletion.
